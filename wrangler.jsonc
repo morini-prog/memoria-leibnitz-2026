@@ -1,0 +1,6 @@
+{
+  "name": "memoria-leibnitz-2026",
+  "compatibility_date": "2026-11-09",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." }
+}
