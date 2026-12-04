@@ -66,12 +66,35 @@ lucide.createIcons({icons});\``);if(typeof t>"u")throw new Error("`createIcons()
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr .72fr;gap:24px}.hero-art{height:320px}.art-paper{height:245px;padding:22px}.paper-title{font-size:23px;margin-top:25px}.art-halo{width:260px;height:260px}.purpose-layout,.framework{grid-template-columns:1fr;gap:25px}.purpose-intro,.framework-intro{position:static}.synthesis-grid{grid-template-columns:1fr 1fr}.challenges-grid{grid-template-columns:1fr 1fr}.challenge-card.featured{grid-column:span 2}.synthesis-card{min-height:190px}}
     @media(max-width:680px){.wrap{width:min(calc(100% - 32px),var(--max))}.nav{min-height:62px}.nav-toggle{display:grid}.navlinks{display:none;position:absolute;left:0;right:0;top:62px;background:rgba(246,246,243,.98);padding:10px 22px 18px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid #e7eae7}.navlinks a:last-child{border:0}.hero{padding:66px 0 50px}.hero-grid{grid-template-columns:1fr;gap:12px}.hero h1{font-size:clamp(48px,13vw,72px);margin:18px 0}.hero-art{height:280px;margin-top:10px}.art-paper{width:min(76%,300px);height:220px}.art-halo{width:230px;height:230px}.art-stamp{right:2%;bottom:4px}.paper-title{font-size:22px;margin:22px 0 10px}.intro-grid{grid-template-columns:1fr}.intro-item,.intro-item:first-child{padding:14px 0;border-left:0;border-bottom:1px solid var(--line)}.intro-item:last-child{border-bottom:0}.section{padding:70px 0}.section-head{margin-bottom:30px}.section-head p{font-size:16px}.purpose-grid{grid-template-columns:1fr}.purpose{min-height:auto}.journey-head{display:block}.journey-head .text-link{margin-top:15px}.timeline:before{left:23px}.event summary{gap:12px;padding:17px 14px}.event-icon{width:42px;height:42px}.event-title strong{font-size:16px}.event-sub{font-size:12px}.event-body{padding:18px 18px 23px}.synthesis-grid,.balance-grid,.action-grid,.guide,.challenges-grid{grid-template-columns:1fr}.challenge-card.featured{grid-column:auto;grid-template-columns:auto 1fr;gap:13px}.challenge-card{min-height:0}.synthesis-card{min-height:0}.next-panel{border-radius:19px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-note{text-align:left}.hero-actions .button{width:100%}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+    .memory-video{padding:clamp(36px,6vw,76px) 0;background:#fff}
+    .memory-video .video-wrap{max-width:880px;margin-inline:auto}
+    .memory-video h2{font:800 clamp(29px,4.4vw,48px)/1.1 Manrope,sans-serif;letter-spacing:-.045em;margin:10px 0 14px}
+    .memory-video .video-intro{max-width:72ch;margin:0 0 22px;line-height:1.65}
+    .memory-video .video-frame{position:relative;aspect-ratio:16 / 9;background:#102b3c;border-radius:16px;overflow:hidden;box-shadow:0 10px 28px #102b3c22}
+    .memory-video .video-frame iframe,.memory-video .video-poster,.memory-video .video-poster img{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .memory-video .video-poster{display:grid;place-items:center;text-decoration:none;color:#fff}
+    .memory-video .video-poster img{object-fit:cover}
+    .memory-video .video-poster::after{content:"";position:absolute;inset:0;background:#102b3c40;pointer-events:none}
+    .memory-video .video-play{z-index:1;display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:#102b3c;color:#fff;border:2px solid #fe5000;font-weight:800}
+    .memory-video .video-play svg{width:18px;height:18px;fill:#fe5000}
+    .memory-video .video-poster:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+    .memory-video .video-external{display:inline-block;margin-top:14px;color:#075985;text-underline-offset:3px;font-weight:700}
   </style>
 </head>
 <body>
   <header class="topbar"><nav class="nav wrap" aria-label="Navegación principal"><a class="brand" href="#inicio" aria-label="Instituto Leibnitz"><span class="brand-logo"><img src="/instituto-leibnitz-logo.png" alt=""></span><span class="brand-name">INSTITUTO <b>LEIBNITZ</b></span></a><button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlinks"><i data-lucide="menu"></i></button><div class="navlinks" id="navlinks"><a href="#propositos">Propósitos</a><a href="#recorrido">Jornadas</a><a href="#lectura">Síntesis</a><a href="#balance">Desafíos</a><a href="#prioridades">2027</a><a href="#evidencias">Evidencias</a><a href="#marco">Documentos</a></div></nav></header>
   <main>
     <section class="hero" id="inicio"><div class="wrap hero-grid"><div><div class="eyebrow">Portafolio institucional · 2026</div><h1>Instituto <em>Leibnitz</em></h1><p class="lead">Un recorrido por lo que compartimos en las Jornadas de Formación Situada, lo que aprendimos como comunidad y los desafíos que queremos seguir pensando con otros colegas.</p><div class="hero-meta"><span><strong>Instituto Leibnitz</strong></span><span>Villa María, Córdoba</span><span>Zona de Inspección R4/5</span><span>Supervisora Andrea Riva · Director Marcelo Morini</span></div><div class="hero-actions"><a class="button button-primary" href="#recorrido">Recorrer las jornadas <i data-lucide="move-down-right"></i></a><a class="button button-quiet" href="#balance">Ver los desafíos <i data-lucide="arrow-down"></i></a></div></div><div class="hero-art" aria-label="Ilustración de un portafolio institucional"><div class="art-halo"></div><div class="art-paper back"></div><div class="art-paper"><div class="paper-top"><span>Instituto Leibnitz</span><span class="paper-mark"><i data-lucide="book-open"></i></span></div><div class="paper-title">Memoria<br>institucional <span>2026.</span></div><div class="paper-lines"><i></i><i></i><i></i></div><div class="paper-foot">JORNADAS DE FORMACIÓN SITUADA · 2026</div></div><div class="art-stamp">Aprender<br>del recorrido</div></div></div></section>
+    <section class="memory-video" id="video-memoria" aria-labelledby="video-memoria-titulo"><div class="wrap"><div class="video-wrap">
+      <div class="kicker">Video resumen</div>
+      <h2 id="video-memoria-titulo">El 2026 del Leibnitz en video</h2>
+      <p class="video-intro">Un recorrido por las Jornadas de Formación Situada 2026 del Instituto Leibnitz de Villa María. La memoria recupera la Feria de Ciencias, el Hackathon y el trabajo docente, y presenta dos prioridades para 2027: impulsar la apertura de nuevas carreras y fortalecer el ingreso y las alfabetizaciones académica y digital.</p>
+      <div class="video-frame"><a class="video-poster" id="reproducir-memoria" href="https://youtu.be/EL8arOqOpXY" aria-label="Reproducir el video de la Memoria Institucional">
+        <img src="https://i.ytimg.com/vi/EL8arOqOpXY/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l14 8-14 8z"/></svg>Reproducir</span>
+      </a></div>
+      <a class="video-external" href="https://youtu.be/EL8arOqOpXY" target="_blank" rel="noopener">Ver el video en YouTube</a>
+    </div></div></section>
     <div class="intro-strip"><div class="wrap intro-grid"><div class="intro-item"><strong>Memoria institucional 2026</strong><span>Reunimos ideas, acuerdos y evidencias del trabajo institucional.</span></div><div class="intro-item"><strong>Cuatro carreras</strong><span>Docentes compartieron experiencias y desafíos de sus equipos.</span></div><div class="intro-item"><strong>Un propósito común</strong><span>Seguir mejorando la enseñanza y el acompañamiento.</span></div></div></div>
     <section class="section" id="propositos"><div class="wrap purpose-layout"><div class="purpose-intro"><div class="kicker">Punto de partida</div><h2>¿Qué nos propusimos?</h2><p>Estos acuerdos y desafíos orientan el trabajo que venimos haciendo como comunidad educativa.</p></div><div class="purpose-grid">
       <article class="purpose"><span class="purpose-icon"><i data-lucide="messages-square"></i></span><h3>Compartir acuerdos</h3><p>Ponernos de acuerdo sobre cómo enseñar, acompañar y organizarnos.</p></article>
@@ -116,6 +139,21 @@ lucide.createIcons({icons});\``);if(typeof t>"u")throw new Error("`createIcons()
     const all=document.querySelector('.expand-all'),events=[...document.querySelectorAll('.event')];
     all.addEventListener('click',()=>{const open=events.some(e=>!e.open);events.forEach(e=>e.open=open);all.querySelector('span').textContent=open?'Cerrar todas':'Abrir todas';all.querySelector('i').setAttribute('data-lucide',open?'list-collapse':'list-plus');lucide.createIcons()});
     if('IntersectionObserver' in window){const observer=new IntersectionObserver(items=>items.forEach(item=>{if(item.isIntersecting){item.target.classList.add('visible');observer.unobserve(item.target)}}),{threshold:.12});document.querySelectorAll('.section-head,.purpose,.event,.synthesis-card,.balance-card,.quote').forEach(el=>{el.classList.add('reveal');observer.observe(el)})}
+  </script>
+  <script>
+    const memoryPoster=document.getElementById('reproducir-memoria');
+    memoryPoster.addEventListener('click',function(event){
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();
+      const player=document.createElement('iframe');
+      player.title='El 2026 del Leibnitz en video';
+      player.referrerPolicy='strict-origin-when-cross-origin';
+      player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.allowFullscreen=true;
+      player.src='https://www.youtube-nocookie.com/embed/EL8arOqOpXY?autoplay=1';
+      memoryPoster.replaceWith(player);
+      player.focus();
+    });
   </script>
 </body>
 </html>
